@@ -1,3 +1,7 @@
+### Examples
+
+Examples of repository definitions can be found [here](https://github.com/dangernoodle-io/dangernoodle-io-repos).
+
 ## Usage
 
 ### Docker
